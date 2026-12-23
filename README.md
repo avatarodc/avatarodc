@@ -13,6 +13,7 @@ Je conçois et livre des applications web et mobiles, du back-end jusqu'à l'int
 | Projet | Ce qu'il montre | Technologies |
 |---|---|---|
 | [Gestion de produits en microservices](https://github.com/avatarodc/CRUD-ASP.NET-Core-Angular-) | Passage d'un monolithe à des microservices, décisions d'architecture documentées | .NET 10, Angular 20, Keycloak, PostgreSQL, Redis, Docker |
+| [TransportGP](https://github.com/avatarodc/transportgp) | Plateforme de transport : commandes, suivi GPS, espaces client, transporteur et administrateur (projet de Master) | React, TypeScript, Node.js, Express, Prisma, PostgreSQL |
 | [Chatbot RAG](https://github.com/avatarodc/CHATBOT) | Réponses en langage naturel à partir de documents PDF (projet de Master) | Python, FastAPI, pgvector, Groq, Ollama |
 | [OCR de carte d'identité](https://github.com/avatarodc/cni-ocr-postgres) | Extraction et contrôle des champs d'une CNI sénégalaise | Python, OpenCV, Tesseract, PostgreSQL |
 | [GitOps Kubernetes](https://github.com/avatarodc/k8s-gitops) | Déploiement automatique depuis Git | Kubernetes, Helm, Argo CD |
